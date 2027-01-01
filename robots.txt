@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://borasoleo-web.github.io/parrucchiere2/sitemap.xml
